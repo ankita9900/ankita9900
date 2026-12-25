@@ -1,7 +1,7 @@
 # ⋘ 👩🏻‍💻 MY INFO : 
 
 
-## <div align="center"><img src="https://readme-typing-svg.demolab.com?lines=Software+Developer;Tech+Enthusiast;Always+Learning" /></div>
+
 
 
 
