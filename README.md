@@ -12,7 +12,7 @@
 
 
 
-<h3 align="center">🏆 GitHub Trophies :</h3>
+
 <div align="center">
   <img src="./trophies.svg" alt="Ankita Mondal GitHub Trophies" />
 </div>
