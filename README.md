@@ -13,9 +13,10 @@
 
 <br><br>
 
-<div align="center">
+<p align="center">
   <img src="./trophies.svg" alt="Ankita Mondal GitHub Trophies" />
-</div>
+</p>
+
 
 
 
@@ -27,10 +28,7 @@
 <div align="center"><img src="https://github.com/user-attachments/assets/fddcdbcd-5ea2-4416-9f59-ca7fd9394aca" width="300"><div align="center">
 
 
-<h3 align="center">🏆 GitHub Trophies :</h3>
-<div align="center">
-  <img src="./trophies.svg" alt="Ankita Mondal GitHub Trophies" />
-</div>
+
 
 
  📫 How to reach me :- **ankitamondal2k25@gmail.com**
