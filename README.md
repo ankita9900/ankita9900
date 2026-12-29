@@ -27,7 +27,9 @@
 <div align="center"><img src="https://github.com/user-attachments/assets/fddcdbcd-5ea2-4416-9f59-ca7fd9394aca" width="300"><div align="center">
 
 
-<p align="centre"> <img src="https://komarev.com/ghpvc/?username=ankita9900&label=Profile%20views&color=0e75b6&style=flat" alt="ankita9900" /> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ankita9900&label=👁️%20PROFILE%20VIEWS&color=a855f7&style=for-the-badge" alt="ankita9900" />
+</p>
 
 
  📫 How to reach me :- **ankitamondal2k25@gmail.com**
