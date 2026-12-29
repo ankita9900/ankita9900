@@ -99,7 +99,6 @@
 
   <!-- Header Section -->
   <g transform="translate(32, 30)">
-    <!-- Accent Pill -->
     <rect x="0" y="2" width="6" height="28" rx="3" fill="url(#grad4)"/>
     <text x="16" y="18" class="font-sans" font-size="18" font-weight="700" fill="#f8fafc" letter-spacing="0.4">
       Ankita Mondal <tspan fill="#64748b" font-weight="500" font-size="14"> // @ankita9900</tspan>
@@ -108,38 +107,30 @@
       HOLOGRAPHIC TROPHY CABINET
     </text>
 
-    <!-- Right Stack Badge -->
     <g transform="translate(604, 4)">
       <rect x="0" y="0" width="212" height="28" rx="14" fill="#1e293b" fill-opacity="0.8" stroke="#334155" stroke-width="1"/>
       <circle cx="16" cy="14" r="4" fill="#34d399"/>
       <text x="28" y="18" class="font-mono" font-size="11" font-weight="600" fill="#e2e8f0">
-        HTML · CSS · PYTHON
+        HTML · PYTHON · CSS
       </text>
     </g>
   </g>
 
-  <!-- Divider -->
   <line x1="32" y1="80" x2="848" y2="80" stroke="#1e293b" stroke-width="1.2"/>
 
   <!-- ==================== TROPHY 1: REPO ARCHITECT ==================== -->
   <g transform="translate(32, 98)">
     <rect x="0" y="0" width="152" height="190" rx="14" fill="url(#cardBg)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2"/>
-    <!-- Top Rank Badge -->
     <rect x="106" y="10" width="36" height="20" rx="10" fill="#0ea5e9" fill-opacity="0.2" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1"/>
     <text x="124" y="24" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#38bdf8">A+</text>
 
-    <!-- Trophy Icon -->
     <g class="float-1" transform="translate(76, 62)">
       <circle cx="0" cy="0" r="28" fill="#0ea5e9" fill-opacity="0.12"/>
-      <!-- Cup -->
       <path d="M-14 -14 H14 V-2 C14 7 8 13 0 13 C-8 13 -14 7 -14 -2 Z" fill="url(#grad1)" filter="url(#softGlow)"/>
-      <!-- Handles -->
       <path d="M-14 -10 H-20 C-21 -10 -21 -2 -14 0" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" fill="none"/>
       <path d="M14 -10 H20 C21 -10 21 -2 14 0" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-      <!-- Stem & Base -->
       <rect x="-3" y="13" width="6" height="8" fill="#38bdf8"/>
       <rect x="-11" y="21" width="22" height="4" rx="2" fill="#38bdf8"/>
-      <!-- Code Symbol inside -->
       <path d="M-5 -5 L-8 -2 L-5 1 M5 -5 L8 -2 L5 1" stroke="#090d16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
     </g>
 
@@ -147,9 +138,8 @@
     <text x="76" y="136" text-anchor="middle" class="font-mono" font-size="12" font-weight="600" fill="#38bdf8">7 Public Repos</text>
     <text x="76" y="153" text-anchor="middle" class="font-sans" font-size="10" fill="#94a3b8">Active Builder</text>
 
-    <!-- Progress Bar -->
     <rect x="18" y="168" width="116" height="6" rx="3" fill="#0f172a"/>
-    <rect x="18" y="168" width="92" height="6" rx="3" fill="url(#grad1)" class="bar-anim"/>
+    <rect x="18" y="168" width="81" height="6" rx="3" fill="url(#grad1)" class="bar-anim"/>
   </g>
 
   <!-- ==================== TROPHY 2: STARGAZER ==================== -->
@@ -160,7 +150,6 @@
 
     <g class="float-2" transform="translate(76, 62)">
       <circle cx="0" cy="0" r="28" fill="#f59e0b" fill-opacity="0.12"/>
-      <!-- Star Trophy -->
       <path d="M0 -18 L5 -6 L18 -5 L8 4 L11 17 L0 10 L-11 17 L-8 4 L-18 -5 L-5 -6 Z" fill="url(#grad2)" filter="url(#softGlow)"/>
       <rect x="-10" y="20" width="20" height="4" rx="2" fill="#f59e0b"/>
     </g>
@@ -170,7 +159,7 @@
     <text x="76" y="153" text-anchor="middle" class="font-sans" font-size="10" fill="#94a3b8">Rising Spark</text>
 
     <rect x="18" y="168" width="116" height="6" rx="3" fill="#0f172a"/>
-    <rect x="18" y="168" width="76" height="6" rx="3" fill="url(#grad2)" class="bar-anim"/>
+    <rect x="18" y="168" width="35" height="6" rx="3" fill="url(#grad2)" class="bar-anim"/>
   </g>
 
   <!-- ==================== TROPHY 3: COMMUNITY ==================== -->
@@ -181,7 +170,6 @@
 
     <g class="float-3" transform="translate(76, 62)">
       <circle cx="0" cy="0" r="28" fill="#ec4899" fill-opacity="0.12"/>
-      <!-- Crown / Network Crest -->
       <path d="M-16 8 L-18 -8 L-8 0 L0 -14 L8 0 L18 -8 L16 8 Z" fill="url(#grad3)" filter="url(#softGlow)"/>
       <rect x="-15" y="12" width="30" height="5" rx="2.5" fill="#f472b6"/>
       <circle cx="-18" cy="-10" r="2.5" fill="#fbcfe8"/>
@@ -194,7 +182,7 @@
     <text x="76" y="153" text-anchor="middle" class="font-sans" font-size="10" fill="#94a3b8">6 Following</text>
 
     <rect x="18" y="168" width="116" height="6" rx="3" fill="#0f172a"/>
-    <rect x="18" y="168" width="68" height="6" rx="3" fill="url(#grad3)" class="bar-anim"/>
+    <rect x="18" y="168" width="46" height="6" rx="3" fill="url(#grad3)" class="bar-anim"/>
   </g>
 
   <!-- ==================== TROPHY 4: POLYGLOT ==================== -->
@@ -205,7 +193,6 @@
 
     <g class="float-4" transform="translate(76, 62)">
       <circle cx="0" cy="0" r="28" fill="#a855f7" fill-opacity="0.14"/>
-      <!-- Diamond Gem -->
       <polygon points="0,-18 16,-4 0,18 -16,-4" fill="url(#grad4)" filter="url(#softGlow)"/>
       <polygon points="0,-18 16,-4 0,-2 -16,-4" fill="#e9d5ff" fill-opacity="0.35"/>
       <line x1="0" y1="-18" x2="0" y2="18" stroke="#f3e8ff" stroke-opacity="0.4" stroke-width="1"/>
@@ -213,10 +200,10 @@
 
     <text x="76" y="118" text-anchor="middle" class="font-sans" font-size="13" font-weight="700" fill="#f1f5f9">Polyglot Dev</text>
     <text x="76" y="136" text-anchor="middle" class="font-mono" font-size="12" font-weight="600" fill="#c084fc">3 Languages</text>
-    <text x="76" y="153" text-anchor="middle" class="font-sans" font-size="10" fill="#94a3b8">Web &amp; Python</text>
+    <text x="76" y="153" text-anchor="middle" class="font-sans" font-size="10" fill="#94a3b8">Multi-Stack</text>
 
     <rect x="18" y="168" width="116" height="6" rx="3" fill="#0f172a"/>
-    <rect x="18" y="168" width="106" height="6" rx="3" fill="url(#grad4)" class="bar-anim"/>
+    <rect x="18" y="168" width="87" height="6" rx="3" fill="url(#grad4)" class="bar-anim"/>
   </g>
 
   <!-- ==================== TROPHY 5: VETERAN ==================== -->
@@ -227,9 +214,7 @@
 
     <g class="float-5" transform="translate(76, 62)">
       <circle cx="0" cy="0" r="28" fill="#10b981" fill-opacity="0.12"/>
-      <!-- Shield -->
       <path d="M0 -18 L15 -11 V2 C15 11 8 17 0 20 C-8 17 -15 11 -15 2 V-11 Z" fill="url(#grad5)" filter="url(#softGlow)"/>
-      <!-- Checkmark -->
       <path d="M-6 1 L-1 6 L7 -4" stroke="#090d16" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
     </g>
 
@@ -238,12 +223,12 @@
     <text x="76" y="153" text-anchor="middle" class="font-sans" font-size="10" fill="#94a3b8">Consistent Coder</text>
 
     <rect x="18" y="168" width="116" height="6" rx="3" fill="#0f172a"/>
-    <rect x="18" y="168" width="88" height="6" rx="3" fill="url(#grad5)" class="bar-anim"/>
+    <rect x="18" y="168" width="77" height="6" rx="3" fill="url(#grad5)" class="bar-anim"/>
   </g>
 
   <!-- Footer -->
   <text x="32" y="311" class="font-mono" font-size="10" fill="#64748b">
-    CUSTOM EDITION • DESIGNED FOR @ankita9900
+    CUSTOM EDITION • AUTO-UPDATED FOR @ankita9900
   </text>
   <text x="848" y="311" text-anchor="end" class="font-mono" font-size="10" fill="#64748b">
     RANK SYSTEM: S / A+ / A / B+ / B
