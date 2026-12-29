@@ -28,8 +28,9 @@
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ankita9900&label=👁️%20PROFILE%20VIEWS&color=a855f7&style=for-the-badge" alt="ankita9900" />
+  <img src="./views-badge.svg" alt="ankita9900 profile views" />
 </p>
+
 
 
  📫 How to reach me :- **ankitamondal2k25@gmail.com**
