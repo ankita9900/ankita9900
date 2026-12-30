@@ -18,7 +18,7 @@ jobs:
         uses: maurodesouza/github-readme-activity-graph-action@v1
         with:
           username: ${{ github.repository_owner }}
-          options: theme=tokyo-night&area=true&hide_border=true
+          options: bg_color=0d1117&color=2dd4bf&title_color=2dd4bf&line=e11d48&area_color=e11d48&point=38bdf8&area=true&hide_border=true
           output_path: dist/activity-graph.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
