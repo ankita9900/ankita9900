@@ -34,10 +34,9 @@
 
 
 
- <p align="center">
-  <img src="./views-badge.svg" alt="ankita9900 profile views" />
+<p align="center">
+  <img src="https://neon-views-badge.vercel.app/api/views?username=ankita9900" alt="ankita9900 profile views" />
 </p>
-
 
 
 <hr style="border:1px solid #ccc;"/>
